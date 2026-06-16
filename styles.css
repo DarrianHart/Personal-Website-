@@ -125,6 +125,15 @@ h1 {
   line-height: 1.7;
   color: var(--text-mid);
   font-style: italic;
+  margin-bottom: 0.8rem;
+}
+
+.quote {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--text-dark);
+  letter-spacing: 0.04em;
+  margin-top: -1rem;
   margin-bottom: 2.4rem;
 }
 
